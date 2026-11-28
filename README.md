@@ -4,6 +4,10 @@
 
 [Explore FL Study Guide](https://flstudyguide.com) · [Browse courses](https://flstudyguide.com/catalog)
 
+## Founder case study
+
+[Read how Stephen Baughn is building FL Study Guide](CASE-STUDY.md): the problem, product and engineering decisions, and progress toward launch.
+
 ## Product screenshots
 
 ### Course discovery
