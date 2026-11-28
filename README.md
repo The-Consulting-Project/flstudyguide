@@ -4,6 +4,20 @@
 
 [Explore FL Study Guide](https://flstudyguide.com) · [Browse courses](https://flstudyguide.com/catalog)
 
+## Product screenshots
+
+### Course discovery
+
+Browse the catalog and narrow courses by grade, program, subject, or exam.
+
+![FL Study Guide course catalog with search, filters, and course cards](screenshots/flstudyguide-catalog.jpg)
+
+### A clear starting point for families
+
+The home page introduces the study materials and directs families to available courses.
+
+![FL Study Guide home page for Florida students in grades 5–12](screenshots/flstudyguide-home.jpg)
+
 ## The product
 
 FL Study Guide brings course notes, vocabulary, practice assessments, and answer explanations into one place. Parents and guardians can browse current courses and topics to find materials for their students.
