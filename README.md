@@ -8,6 +8,10 @@
 
 [Read how Stephen Baughn is building FL Study Guide](CASE-STUDY.md): the problem, product and engineering decisions, and progress toward launch.
 
+## Explore the product
+
+[Two-minute walkthrough](WALKTHROUGH.md) · [Architecture and decisions](ARCHITECTURE.md) · [Dated progress](PROGRESS.md)
+
 ## Product screenshots
 
 ### Course discovery
